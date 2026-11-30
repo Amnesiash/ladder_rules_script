@@ -1,11 +1,11 @@
 # NAME: AI
-# UPDATE: 2026-11-22 22:01
-# TOTAL: 480
+# UPDATE: 2026-12-01 02:19
+# TOTAL: 481
 # IP-CIDR: 5
 # IP-ASN: 1
 # HOST: 216
 # HOST-KEYWORD: 14
-# HOST-SUFFIX: 242
+# HOST-SUFFIX: 243
 # HOST-WILDCARD: 1
 # IP6-CIDR: 1
 
@@ -337,6 +337,7 @@ host-suffix, geller-pa.googleapis.com, ai
 host-suffix, gemini.google, ai
 host-suffix, gemini.google.com, ai
 host-suffix, gemini.gstatic.com, ai
+host-suffix, gemma.ai, ai
 host-suffix, generativeai.google, ai
 host-suffix, generativelanguage.googleapis.com, ai
 host-suffix, githubcopilot.com, ai

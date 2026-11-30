@@ -1,8 +1,8 @@
 # NAME: AI
-# UPDATE: 2026-11-22 22:01
-# TOTAL: 479
+# UPDATE: 2026-12-01 02:19
+# TOTAL: 480
 # DOMAIN: 216
-# DOMAIN-SUFFIX: 242
+# DOMAIN-SUFFIX: 243
 # DOMAIN-KEYWORD: 14
 # IP-CIDR: 5
 # IP-CIDR6: 1
@@ -336,6 +336,7 @@ DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,githubcopilot.com
