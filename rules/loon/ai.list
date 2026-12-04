@@ -1,9 +1,9 @@
 # NAME: AI
-# UPDATE: 2026-12-01 02:19
-# TOTAL: 480
+# UPDATE: 2026-12-04 22:18
+# TOTAL: 481
 # DOMAIN: 216
 # DOMAIN-SUFFIX: 243
-# DOMAIN-KEYWORD: 14
+# DOMAIN-KEYWORD: 15
 # IP-CIDR: 5
 # IP-CIDR6: 1
 # IP-ASN: 1
@@ -473,6 +473,7 @@ DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,diabrowser
+DOMAIN-KEYWORD,geminiweb-pa.clients
 DOMAIN-KEYWORD,generativelanguage
 DOMAIN-KEYWORD,generativelanguage.googleapis
 DOMAIN-KEYWORD,labs.google

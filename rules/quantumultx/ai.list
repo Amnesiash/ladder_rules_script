@@ -1,10 +1,10 @@
 # NAME: AI
-# UPDATE: 2026-12-01 02:19
-# TOTAL: 481
+# UPDATE: 2026-12-04 22:18
+# TOTAL: 482
 # IP-CIDR: 5
 # IP-ASN: 1
 # HOST: 216
-# HOST-KEYWORD: 14
+# HOST-KEYWORD: 15
 # HOST-SUFFIX: 243
 # HOST-WILDCARD: 1
 # IP6-CIDR: 1
@@ -474,6 +474,7 @@ host-keyword, claude, ai
 host-keyword, colab, ai
 host-keyword, developerprofiles, ai
 host-keyword, diabrowser, ai
+host-keyword, geminiweb-pa.clients, ai
 host-keyword, generativelanguage, ai
 host-keyword, generativelanguage.googleapis, ai
 host-keyword, labs.google, ai
