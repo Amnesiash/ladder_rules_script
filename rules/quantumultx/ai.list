@@ -1,11 +1,11 @@
 # NAME: AI
-# UPDATE: 2026-12-04 22:18
-# TOTAL: 482
+# UPDATE: 2026-12-06 23:13
+# TOTAL: 488
 # IP-CIDR: 5
 # IP-ASN: 1
 # HOST: 216
 # HOST-KEYWORD: 15
-# HOST-SUFFIX: 243
+# HOST-SUFFIX: 249
 # HOST-WILDCARD: 1
 # IP6-CIDR: 1
 
@@ -229,9 +229,11 @@ host-suffix, agentclientprotocol.com, ai
 host-suffix, agnes-ai.com, ai
 host-suffix, ai.azure.com, ai
 host-suffix, ai.com, ai
+host-suffix, ai.meta.com, ai
 host-suffix, ai.studio, ai
 host-suffix, aicode.googleapis.com, ai
 host-suffix, aida.googleapis.com, ai
+host-suffix, aidemos.meta.com, ai
 host-suffix, aiproxy.io, ai
 host-suffix, aisandbox-pa.googleapis.com, ai
 host-suffix, aistudio.google.com, ai
@@ -378,6 +380,7 @@ host-suffix, launchdarkly.com, ai
 host-suffix, leonardo.ai, ai
 host-suffix, livekit.cloud, ai
 host-suffix, liveperson.net, ai
+host-suffix, llama.com, ai
 host-suffix, lmstudio.ai, ai
 host-suffix, lovart.ai, ai
 host-suffix, lpsnmedia.net, ai
@@ -416,6 +419,7 @@ host-suffix, openai.com.cdn.cloudflare.net, ai
 host-suffix, openai.org, ai
 host-suffix, openaiapi-site.azureedge.net, ai
 host-suffix, openaicom.imgix.net, ai
+host-suffix, openaimerge.com, ai
 host-suffix, openart.ai, ai
 host-suffix, openclaw.ai, ai
 host-suffix, opencode.ai, ai
@@ -436,6 +440,7 @@ host-suffix, replicate.com, ai
 host-suffix, replika.com, ai
 host-suffix, robinfrontend-pa.googleapis.com, ai
 host-suffix, runwayml.com, ai
+host-suffix, searchgpt.com, ai
 host-suffix, segment.io, ai
 host-suffix, sentry.io, ai
 host-suffix, sider.ai, ai
@@ -459,6 +464,7 @@ host-suffix, trae.ai, ai
 host-suffix, tripo3d.ai, ai
 host-suffix, turn.livekit.cloud, ai
 host-suffix, typesafe.ai, ai
+host-suffix, vibes.ai, ai
 host-suffix, voyageai.com, ai
 host-suffix, windsurf.build, ai
 host-suffix, windsurf.com, ai
