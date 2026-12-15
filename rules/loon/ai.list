@@ -1,8 +1,8 @@
 # NAME: AI
-# UPDATE: 2026-12-06 23:13
-# TOTAL: 487
+# UPDATE: 2026-12-15 08:28
+# TOTAL: 489
 # DOMAIN: 216
-# DOMAIN-SUFFIX: 249
+# DOMAIN-SUFFIX: 251
 # DOMAIN-KEYWORD: 15
 # IP-CIDR: 5
 # IP-CIDR6: 1
@@ -435,6 +435,8 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replika.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com

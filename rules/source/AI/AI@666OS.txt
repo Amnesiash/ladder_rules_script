@@ -1,7 +1,7 @@
 # NAME: AI
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-12 17:00:25
-# TOTAL: 252
+# UPDATED: 2026-12-14 15:16:53
+# TOTAL: 254
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -201,6 +201,8 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replika.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com

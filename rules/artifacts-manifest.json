@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T20:53:45.949Z",
+  "timestamp": "2026-12-15T00:28:33.383Z",
   "artifacts": [
     {
       "slug": "advertising",
@@ -10,7 +10,7 @@
       "kind": "mihomo-yaml",
       "label": "advertising mihomo",
       "behavior": "classical",
-      "sha256": "c6448c1fe5b97426ee5c8f159340fed3b55c5484ae0852a72cf62d41502b02d0"
+      "sha256": "b4297fc8e7a2acb86ec9d85f91d7d5bd8ebbb66fe6b5799d8f8687e2949ad33b"
     },
     {
       "slug": "advertising",
@@ -21,7 +21,7 @@
       "kind": "quantumultx-list",
       "label": "advertising quantumultx",
       "behavior": "classical",
-      "sha256": "5727434d0727a4ee659fa78f21ed371dcd922b4dd3df7b4fb20c5440f5a36591"
+      "sha256": "7f1f67fc383502616c6e641cda125b22c2eb0c2a5312b33af0e157ed2bc0d6a5"
     },
     {
       "slug": "advertising",
@@ -32,7 +32,7 @@
       "kind": "loon-list",
       "label": "advertising loon",
       "behavior": "classical",
-      "sha256": "bfbc27bd15e8fa505a9f9d011f77d3da91d196e58f38f87013b4d38805e2351a"
+      "sha256": "f508c5c93ebe759233fbf75f719218591f2c9ad33dc6c06cb0ab2c9081691637"
     },
     {
       "slug": "china",
@@ -175,7 +175,7 @@
       "kind": "mihomo-yaml",
       "label": "ai mihomo",
       "behavior": "classical",
-      "sha256": "0e29d79ddadce6f053c32d7ea581598b4ebf5c6285f58eebd7bcc31b570678b6"
+      "sha256": "be0a5e4bc78beb2a6c41efacf293f06fde2ae6efa1fe7a979472ec4e1bf6f482"
     },
     {
       "slug": "ai",
@@ -186,7 +186,7 @@
       "kind": "quantumultx-list",
       "label": "ai quantumultx",
       "behavior": "classical",
-      "sha256": "025896f70b9ba7288b2e5ddf98ac3d66b28f95b10ca56a7f3859c1f73aad9e02"
+      "sha256": "377658e0cb2fdcbeeb5ca787247dac25466deb51fd8a99351c78779088dc3e8f"
     },
     {
       "slug": "ai",
@@ -197,7 +197,7 @@
       "kind": "loon-list",
       "label": "ai loon",
       "behavior": "classical",
-      "sha256": "bc50ed97540590de32fa0786f6cda519edd4e8e1848269f5c2f221e9d190820f"
+      "sha256": "6fb66c1a69fb0454b832da71e529f04a162afeb90d3ded6b85dbb10ff4169cb2"
     },
     {
       "slug": "lan",
