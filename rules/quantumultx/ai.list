@@ -1,11 +1,11 @@
 # NAME: AI
-# UPDATE: 2026-12-15 08:28
-# TOTAL: 490
+# UPDATE: 2026-12-20 19:37
+# TOTAL: 496
 # IP-CIDR: 5
 # IP-ASN: 1
 # HOST: 216
 # HOST-KEYWORD: 15
-# HOST-SUFFIX: 251
+# HOST-SUFFIX: 257
 # HOST-WILDCARD: 1
 # IP6-CIDR: 1
 
@@ -244,6 +244,7 @@ host-suffix, anthropic.com, ai
 host-suffix, anthropic.team, ai
 host-suffix, antigravity-unleash.goog, ai
 host-suffix, antigravity.google, ai
+host-suffix, antigravity.google.com, ai
 host-suffix, antspace.dev, ai
 host-suffix, anythingllm.com, ai
 host-suffix, api.statsig.com, ai
@@ -333,6 +334,7 @@ host-suffix, featuregates.org, ai
 host-suffix, fireworks.ai, ai
 host-suffix, flow.google, ai
 host-suffix, flow.google.com, ai
+host-suffix, g.ai, ai
 host-suffix, gateway.ai.cloudflare.com, ai
 host-suffix, gateway.icloud.com, ai
 host-suffix, geller-pa.googleapis.com, ai
@@ -419,6 +421,7 @@ host-suffix, openai.com.cdn.cloudflare.net, ai
 host-suffix, openai.org, ai
 host-suffix, openaiapi-site.azureedge.net, ai
 host-suffix, openaicom.imgix.net, ai
+host-suffix, openaifoundation.org, ai
 host-suffix, openaimerge.com, ai
 host-suffix, openart.ai, ai
 host-suffix, openclaw.ai, ai
@@ -437,6 +440,7 @@ host-suffix, pplx.ai, ai
 host-suffix, proactivebackend-pa.googleapis.com, ai
 host-suffix, qoder.com, ai
 host-suffix, qwen.ai, ai
+host-suffix, qwen.com, ai
 host-suffix, qwenlm.ai, ai
 host-suffix, replicate.com, ai
 host-suffix, replika.com, ai
@@ -456,6 +460,7 @@ host-suffix, stitch.withgoogle.com, ai
 host-suffix, stripe.com, ai
 host-suffix, synthesia.io, ai
 host-suffix, syntx.ai, ai
+host-suffix, tabbit.ai, ai
 host-suffix, tabnine.com, ai
 host-suffix, talkai.info, ai
 host-suffix, tapnow.ai, ai
@@ -466,6 +471,7 @@ host-suffix, trae.ai, ai
 host-suffix, tripo3d.ai, ai
 host-suffix, turn.livekit.cloud, ai
 host-suffix, typesafe.ai, ai
+host-suffix, undetectable.ai, ai
 host-suffix, vibes.ai, ai
 host-suffix, voyageai.com, ai
 host-suffix, windsurf.build, ai
