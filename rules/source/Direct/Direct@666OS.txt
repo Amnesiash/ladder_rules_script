@@ -1,9 +1,8 @@
 # NAME: Direct
 # AUTHOR: YYDS666
-# UPDATED: 2026-12-24 06:24:07
-# TOTAL: 20
+# UPDATED: 2026-12-26 14:53:11
+# TOTAL: 16
 DOMAIN-SUFFIX,checkip.dyndns.org
-DOMAIN-SUFFIX,checkip.synology.com
 DOMAIN-SUFFIX,checkipv6.dyndns.org
 DOMAIN-SUFFIX,cloudstudio.work
 DOMAIN-SUFFIX,cocopilot.org
@@ -17,8 +16,5 @@ DOMAIN-SUFFIX,musicbrainz.org
 DOMAIN-SUFFIX,ngrok-free.app
 DOMAIN-SUFFIX,ntp.org
 DOMAIN-SUFFIX,quickconnect.to
-DOMAIN-SUFFIX,speedtest.cn
 DOMAIN-SUFFIX,steamcontent.com
-DOMAIN-SUFFIX,synology.com
 DOMAIN-KEYWORD,quickconnect
-DOMAIN-KEYWORD,synology

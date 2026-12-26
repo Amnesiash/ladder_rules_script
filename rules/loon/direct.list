@@ -1,9 +1,9 @@
 # NAME: Direct
-# UPDATE: 2026-11-09 12:55
-# TOTAL: 66
+# UPDATE: 2026-12-26 20:25
+# TOTAL: 62
 # DOMAIN: 24
-# DOMAIN-SUFFIX: 40
-# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 37
+# DOMAIN-KEYWORD: 1
 
 DOMAIN,analytics.strava.com
 DOMAIN,api.841859784.xyz
@@ -31,7 +31,6 @@ DOMAIN,vi.l.qq.com
 DOMAIN,www.freecycle.top
 DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,checkip.dyndns.org
-DOMAIN-SUFFIX,checkip.synology.com
 DOMAIN-SUFFIX,checkipv6.dyndns.org
 DOMAIN-SUFFIX,cloudstudio.work
 DOMAIN-SUFFIX,cocopilot.org
@@ -64,10 +63,7 @@ DOMAIN-SUFFIX,ngrok-free.app
 DOMAIN-SUFFIX,ntp.org
 DOMAIN-SUFFIX,ol.epicgames.com
 DOMAIN-SUFFIX,quickconnect.to
-DOMAIN-SUFFIX,speedtest.cn
 DOMAIN-SUFFIX,steamcontent.com
-DOMAIN-SUFFIX,synology.com
 DOMAIN-SUFFIX,synology.me
 DOMAIN-SUFFIX,tracking-protection.cdn.mozilla.net
 DOMAIN-KEYWORD,quickconnect
-DOMAIN-KEYWORD,synology

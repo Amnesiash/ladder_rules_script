@@ -1,9 +1,9 @@
 # NAME: Direct
-# UPDATE: 2026-11-09 13:54
-# TOTAL: 66
+# UPDATE: 2026-12-26 20:25
+# TOTAL: 62
 # HOST: 24
-# HOST-KEYWORD: 2
-# HOST-SUFFIX: 40
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 37
 
 host, analytics.strava.com, direct
 host, api.841859784.xyz, direct
@@ -31,7 +31,6 @@ host, vi.l.qq.com, direct
 host, www.freecycle.top, direct
 host-suffix, blog.google, direct
 host-suffix, checkip.dyndns.org, direct
-host-suffix, checkip.synology.com, direct
 host-suffix, checkipv6.dyndns.org, direct
 host-suffix, cloudstudio.work, direct
 host-suffix, cocopilot.org, direct
@@ -64,10 +63,7 @@ host-suffix, ngrok-free.app, direct
 host-suffix, ntp.org, direct
 host-suffix, ol.epicgames.com, direct
 host-suffix, quickconnect.to, direct
-host-suffix, speedtest.cn, direct
 host-suffix, steamcontent.com, direct
-host-suffix, synology.com, direct
 host-suffix, synology.me, direct
 host-suffix, tracking-protection.cdn.mozilla.net, direct
 host-keyword, quickconnect, direct
-host-keyword, synology, direct

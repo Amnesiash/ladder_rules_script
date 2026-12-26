@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T13:01:46.004Z",
+  "timestamp": "2026-12-26T12:25:12.911Z",
   "artifacts": [
     {
       "slug": "advertising",
@@ -10,7 +10,7 @@
       "kind": "mihomo-yaml",
       "label": "advertising mihomo",
       "behavior": "classical",
-      "sha256": "602df5d22212a19b9a438297e9c891eac283252ead2f5e29df81cc399ad82b1a"
+      "sha256": "bf0137ed393dcbf2952a08049bbe6ca813c1953994e0daa9323d7ca65ef069bd"
     },
     {
       "slug": "advertising",
@@ -21,7 +21,7 @@
       "kind": "quantumultx-list",
       "label": "advertising quantumultx",
       "behavior": "classical",
-      "sha256": "74e0484545af936a729d8913dd2d72ce2dfdd64913331eec6826781d3b6ec6a5"
+      "sha256": "0e42b76e1b2eef1460cd6329bfee97270def66f84e2fb4d351d2fe9501b48491"
     },
     {
       "slug": "advertising",
@@ -32,7 +32,7 @@
       "kind": "loon-list",
       "label": "advertising loon",
       "behavior": "classical",
-      "sha256": "44f69d6bebd7b4a5db2344ba9ffd9dc32a1c45d1eca6a0874e4fc4a9f8437a3c"
+      "sha256": "d4785dcd0a0d4cc7a2326e3e6eb139bc1df79c0d39b79d0e066018d8812d4955"
     },
     {
       "slug": "china",
@@ -76,7 +76,7 @@
       "kind": "mihomo-yaml",
       "label": "direct mihomo",
       "behavior": "classical",
-      "sha256": "a496a228dddead5de3ad6d8de3e2652a836185a123c8a350870e85ef274f6406"
+      "sha256": "5708f0f9844055727a0fc7853438fe7dbbd9521a5f91e2fd06985d84bda57ea5"
     },
     {
       "slug": "direct",
@@ -87,7 +87,7 @@
       "kind": "quantumultx-list",
       "label": "direct quantumultx",
       "behavior": "classical",
-      "sha256": "2d0129969f86bf161e5db086a1d725737004ba50241c5bb7f8963db1ec955aec"
+      "sha256": "8ad2cbdcb707a1374e83402e3ac3ef06ac42016689a096ed8af7f36dce7e2fc4"
     },
     {
       "slug": "direct",
@@ -98,7 +98,7 @@
       "kind": "loon-list",
       "label": "direct loon",
       "behavior": "classical",
-      "sha256": "ca6e4aaf94f759bf5413f8e45f20fa66fa8a2bdec4e5e47ff0f16b6889aaecd1"
+      "sha256": "77c459e2fd6d082c0bafc3458d724bac5f932ec9612fc1f9208298becfe52795"
     },
     {
       "slug": "proxy",
