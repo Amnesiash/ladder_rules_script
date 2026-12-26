@@ -5,7 +5,7 @@ auto: &a2 {type: url-test, include-all: true, exclude-type: direct, interval: 12
 
 # 兜底故障转移模板 - 按列表顺序取第一个测速可用项
 fb: &a3 {type: fallback, interval: 60, lazy: true, timeout: 2000, max-failed-times: 3, url: 'http://www.gstatic.com/generate_204', hidden: false}
-s: &s1 {type: select, include-all: true, proxies: [FallBack]}
+s: &s1 {type: select, include-all: true, proxies: [FallBack], filter: '^(?!.*(群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author))'}
 
 # 规则集行为模板
 c: &r1 {type: http, behavior: classical, interval: 86400}
