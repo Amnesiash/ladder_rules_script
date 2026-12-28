@@ -1,11 +1,11 @@
 # NAME: AI
-# UPDATE: 2026-12-20 19:37
-# TOTAL: 496
+# UPDATE: 2026-12-28 23:33
+# TOTAL: 502
 # IP-CIDR: 5
 # IP-ASN: 1
 # HOST: 216
 # HOST-KEYWORD: 15
-# HOST-SUFFIX: 257
+# HOST-SUFFIX: 263
 # HOST-WILDCARD: 1
 # IP6-CIDR: 1
 
@@ -229,13 +229,12 @@ host-suffix, agentclientprotocol.com, ai
 host-suffix, agnes-ai.com, ai
 host-suffix, ai.azure.com, ai
 host-suffix, ai.com, ai
+host-suffix, ai.dev, ai
+host-suffix, ai.google.dev, ai
 host-suffix, ai.meta.com, ai
 host-suffix, ai.studio, ai
-host-suffix, aicode.googleapis.com, ai
-host-suffix, aida.googleapis.com, ai
 host-suffix, aidemos.meta.com, ai
 host-suffix, aiproxy.io, ai
-host-suffix, aisandbox-pa.googleapis.com, ai
 host-suffix, aistudio.google.com, ai
 host-suffix, algolia.net, ai
 host-suffix, ant.dev, ai
@@ -256,6 +255,7 @@ host-suffix, arena.ai, ai
 host-suffix, artificialanalysis.ai, ai
 host-suffix, auth0.com, ai
 host-suffix, bard.google.com, ai
+host-suffix, bolt.new, ai
 host-suffix, byteoversea.com, ai
 host-suffix, cerebras.ai, ai
 host-suffix, character.ai, ai
@@ -374,9 +374,9 @@ host-suffix, jules.google, ai
 host-suffix, jules.google.com, ai
 host-suffix, kimi.ai, ai
 host-suffix, kiro.dev, ai
+host-suffix, kling.ai, ai
 host-suffix, labs.google, ai
 host-suffix, labs.google.com, ai
-host-suffix, labstailwind.pa.googleapis.com, ai
 host-suffix, langchain.com, ai
 host-suffix, launchdarkly.com, ai
 host-suffix, leonardo.ai, ai
@@ -384,6 +384,9 @@ host-suffix, livekit.cloud, ai
 host-suffix, liveperson.net, ai
 host-suffix, llama.com, ai
 host-suffix, lmstudio.ai, ai
+host-suffix, lovable.app, ai
+host-suffix, lovable.dev, ai
+host-suffix, lovableproject.com, ai
 host-suffix, lovart.ai, ai
 host-suffix, lpsnmedia.net, ai
 host-suffix, magnific.com, ai
@@ -444,7 +447,6 @@ host-suffix, qwen.com, ai
 host-suffix, qwenlm.ai, ai
 host-suffix, replicate.com, ai
 host-suffix, replika.com, ai
-host-suffix, robinfrontend-pa.googleapis.com, ai
 host-suffix, runwayml.com, ai
 host-suffix, searchgpt.com, ai
 host-suffix, segment.io, ai
@@ -458,6 +460,8 @@ host-suffix, stability.ai, ai
 host-suffix, stablediffusionweb.com, ai
 host-suffix, stitch.withgoogle.com, ai
 host-suffix, stripe.com, ai
+host-suffix, suno.ai, ai
+host-suffix, suno.com, ai
 host-suffix, synthesia.io, ai
 host-suffix, syntx.ai, ai
 host-suffix, tabbit.ai, ai
@@ -472,6 +476,8 @@ host-suffix, tripo3d.ai, ai
 host-suffix, turn.livekit.cloud, ai
 host-suffix, typesafe.ai, ai
 host-suffix, undetectable.ai, ai
+host-suffix, v0.app, ai
+host-suffix, v0.dev, ai
 host-suffix, vibes.ai, ai
 host-suffix, voyageai.com, ai
 host-suffix, windsurf.build, ai
