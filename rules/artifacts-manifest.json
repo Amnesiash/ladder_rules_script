@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T14:31:45.944Z",
+  "timestamp": "2026-12-30T13:39:10.748Z",
   "artifacts": [
     {
       "slug": "advertising",
@@ -10,7 +10,7 @@
       "kind": "mihomo-yaml",
       "label": "advertising mihomo",
       "behavior": "classical",
-      "sha256": "74e978bc5e1e74deffac0fc29f6a32758ec3d69b71f32d497bf70c67df2cf559"
+      "sha256": "35c40c04d7a6d4dc5b627eea8b86ed6f7faa49e566abd7d4c76a0a670074ed03"
     },
     {
       "slug": "advertising",
@@ -21,7 +21,7 @@
       "kind": "quantumultx-list",
       "label": "advertising quantumultx",
       "behavior": "classical",
-      "sha256": "f33fd4f7be8266f3f4c671c61c690890c7c77a9339ddc9b4ddfdeccce2d9a7fc"
+      "sha256": "472778c710b5a067df3e27a5d8b989f8b1e5282ef2294550023013d966999079"
     },
     {
       "slug": "advertising",
@@ -32,7 +32,7 @@
       "kind": "loon-list",
       "label": "advertising loon",
       "behavior": "classical",
-      "sha256": "4a48f4eb6ed7ee6b0dbd75f04a8b66d8b3fc8f885e05a5c59877db81a5c1b79d"
+      "sha256": "be79b786c2905a1990c866a758096705f0b459c6d3b333579ea11def19001d2f"
     },
     {
       "slug": "china",
